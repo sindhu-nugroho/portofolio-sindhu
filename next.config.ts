@@ -3,6 +3,8 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   devIndicators: { position: "bottom-right" },
   output: "export",
+  basePath: repoBase,
+  assetPrefix: `${repoBase}/`,
   images: {
     unoptimized: true,
   },
