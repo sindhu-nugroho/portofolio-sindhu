@@ -2,6 +2,11 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   devIndicators: { position: "bottom-right" },
+  output: "export",
+  images: {
+    unoptimized: true,
+  },
+  trailingSlash: true,
   /* config options here */
   experimental: {
     agentFeedback: true,
