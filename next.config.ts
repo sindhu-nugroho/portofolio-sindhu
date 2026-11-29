@@ -1,5 +1,7 @@
 import type { NextConfig } from "next";
 
+const repoBase = "/portofolio-sindhu";
+
 const nextConfig: NextConfig = {
   devIndicators: { position: "bottom-right" },
   output: "export",
