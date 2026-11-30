@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element -- This portfolio uses native image URLs. */
 import Head from "next/head";
 import { SpeechReader } from "@/components/speech-reader";
 import { WorkProjects } from "@/components/work-projects";
@@ -8,7 +9,7 @@ import {
   WorthWatching,
 } from "@/components/interactive-details";
 import { Certificates, Gallery, MotionEffects } from "@/components/portfolio-extras";
-import Image from "next/image";
+import { imgSrc } from "@/lib/assets";
 import { useEffect, useState } from "react";
 import { ArrowDown, Menu, X, Plus, Minus } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -235,12 +236,13 @@ export default function Home() {
                     <span className="institution">{l(e.place)}</span>
                     <p>{l(e.description)}</p>
                   </div>
-                  <Image
+                  <img
                     className="school-logo"
-                    src={e.logo}
+                    src={imgSrc(e.logo)}
                     alt={t("School logo placeholder", "学校标志占位图")}
                     width={64}
                     height={64}
+                    loading="lazy"
                   />
                 </article>
               ))}
@@ -374,12 +376,13 @@ export default function Home() {
                     aria-label={t(`Explore ${p.name}`, `查看 ${p.name}`)}
                   >
                     <div className={`project-art ${p.type}`}>
-                      <Image
+                      <img
                         className="project-image"
-                        src={p.image}
+                        src={imgSrc(p.image)}
                         alt={l(p.title)}
                         width={1900}
                         height={826}
+                        loading="lazy"
                       />
                       <span className="art-label">
                         {p.id} / {l(p.category)}

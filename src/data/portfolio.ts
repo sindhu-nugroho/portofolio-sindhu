@@ -1,5 +1,6 @@
+import { imgSrc } from "../lib/assets";
 // Replace these sample values with your own details. Keep both translations in sync.
-export const profile = { name: "Sindhu Wijaya Mulyo Nugroho", chineseName: "辛远川", email: "xin-yc26@mails.tsinghua.edu.cn", portrait: "/IMG_2535-backlight-retouched.png" };
+export const profile = { name: "Sindhu Wijaya Mulyo Nugroho", chineseName: "辛远川", email: "xin-yc26@mails.tsinghua.edu.cn", portrait: imgSrc("/IMG_2535-backlight-retouched.png"), };
 export type Localized = { en: string; zh: string };
 export const education = [
  { logo: "/usm.svg", date: "2017 — 2022", title: {en:"Universitas Semarang",zh:"三宝垄大学"}, place:{en:"Undergraduate · Informatics Engineering",zh:"本科 · 信息工程学"}, description:{en:"Focus on programming langguage, tech stack frameworks and system development",zh:"侧重编程语言、技术栈框架与系统开发"}},

@@ -1,4 +1,3 @@
-import { imgSrc } from "@/lib/assets";
 const BASE = "/portofolio-sindhu";
 
 const HEIC_REPLACEMENTS: Record<string, string> = {
